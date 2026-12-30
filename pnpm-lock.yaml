@@ -7,52 +7,46 @@ importers:
     configDependencies: {}
     packageManagerDependencies:
       '@pnpm/exe':
-        specifier: 11.10.0
-        version: 11.10.0
+        specifier: 11.29.2
+        version: 11.29.2
       pnpm:
-        specifier: 11.10.0
-        version: 11.10.0
+        specifier: 11.29.2
+        version: 11.29.2
 
 packages:
 
-  '@pnpm/exe@11.10.0':
-    resolution: {integrity: sha512-mrmfi2C7LpZkyq0voKKye6MzrK8/K7tYQRiSB/jqOiwnFtQxxcA3xGTY9cEsrGpNl2ClPecQofLuj+BO8AIsxw==}
+  '@pnpm/exe@11.29.2':
+    resolution: {integrity: sha512-sSz2z9/G+poY1OJklK2g92PXpHaolHj/6PoLkLXNXUcf9EDOTpElwW57hLc8s+kHeX70K3GUXaGri1MJTeKEcw==}
     hasBin: true
 
-  '@pnpm/linux-arm64@11.10.0':
-    resolution: {integrity: sha512-NbvDeUfs0SJuli9OPvgVvmnlbo2DvJ861XGXKrzgLu5AuTnLDLXgbZEEUd8mJ5I0YNrqOVXSWVfWEqiAazWzPA==}
+  '@pnpm/linux-arm64@11.29.2':
+    resolution: {integrity: sha512-uFu6fcGOLOc2/z0IbvCQEUymyL912huVg61gZSwdy3362qC9Fiy9ZgPJZQRfN+QXTl9Uk9ZtrBWGuKNiSQus/Q==}
     cpu: [arm64]
     os: [linux]
 
-  '@pnpm/linux-x64@11.10.0':
-    resolution: {integrity: sha512-kdgb8BXZ/3XQ0x2cOmgLmsij7+SUIqd1bcV6OZhdGzQiDrOY6FAPrR+Y2Bp+NjrrhjzMHVm5pZrrmdeC67ymSQ==}
+  '@pnpm/linux-x64@11.29.2':
+    resolution: {integrity: sha512-Yy0v1pd0+97YhTsMgmPsAMG7mZ7jC+wrOIOFOsh0CrQhgePKc/wH7JKhVmt+bIHCve6+B8mCk/QVj4DN/qebPQ==}
     cpu: [x64]
     os: [linux]
 
-  '@pnpm/linuxstatic-arm64@11.10.0':
-    resolution: {integrity: sha512-JE1WrSyKGvqGQgWzqrMXn//ehedpiRax3hi1oP+v6mhvcnlJD1lpfXsjSfIFl9weTWC5KVtFbxSNKbKWfP+v6g==}
-    cpu: [arm64]
-    os: [linux]
-    libc: [musl]
-
-  '@pnpm/linuxstatic-x64@11.10.0':
-    resolution: {integrity: sha512-1TBZVRkWb78GnsusIfVgwz20MOOW0fyehW+qLL3MxE9vT0IedNWsAhe3KWXgEvtC4M7NtMt55uQQJm+1egwBkA==}
+  '@pnpm/linuxstatic-x64@11.29.2':
+    resolution: {integrity: sha512-2gzsnXK4nZ9uo9foc0AdI2jAhySAW5TCKg1vwdUxlzGWceQH3zCaKSCBp5VLUbJgkqAkmKgx5iCK31aXMt9Rbw==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@pnpm/macos-arm64@11.10.0':
-    resolution: {integrity: sha512-94AVpPixBqyNT6SHYvIKFb1bfaHR5vxBzZsiFJahNSlGkgyPrgzmcqDiloZ/Jl+zxJd8L5PU1ddP0Q9PZnRqlA==}
+  '@pnpm/macos-arm64@11.29.2':
+    resolution: {integrity: sha512-UT/rb2DKf0HPFncgPSmMP/C53Cf2OHC+nvB23L6rbnnSj/CcRXsXtBJRLx0aC+HfAfwYzxQOayJrts7UoWCeRA==}
     cpu: [arm64]
     os: [darwin]
 
-  '@pnpm/win-arm64@11.10.0':
-    resolution: {integrity: sha512-g2Ymnq+LgVyZaWsGBQSlpIcBCOOxyLky2UX+kTwGiIXnj6k/xXqZR0ZJLuxeiGNh/CVmhftOqokpyJNzyj8kng==}
+  '@pnpm/win-arm64@11.29.2':
+    resolution: {integrity: sha512-0Jx2QU4EWbwHciSmU7O6JZUdVymc3Sbw7USQJBWxdLn03O8UpfktJ56/S9o+Cotq/+SofyWnTSh7Y3LI1JZ8Cw==}
     cpu: [arm64]
     os: [win32]
 
-  '@pnpm/win-x64@11.10.0':
-    resolution: {integrity: sha512-kCHYZudUEBjrEchgnJUnNHCdvLXpUZun2z0rMAeP5DymsaXwEVvVzGj220iR/NyhgDocJUmgtTKtwL/ejL785Q==}
+  '@pnpm/win-x64@11.29.2':
+    resolution: {integrity: sha512-VMZ6P2bfU1gWIgZBEhu7lRIc7M2FhW/Y3hQ3JM6bOFRihFpOVm0MuPnBBks0k7SxcPFpC8nf57b/xCfqc68xNQ==}
     cpu: [x64]
     os: [win32]
 
@@ -116,45 +110,41 @@ packages:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
     engines: {node: '>=8'}
 
-  pnpm@11.10.0:
-    resolution: {integrity: sha512-C3+LmAYAMZBMAX46QesYehbUDuuCm5XE+MsDaBdh/Eq1PdIZEVubRH9NzhoFohR2RGHn03AzkqnzL5URzoyGyA==}
+  pnpm@11.29.2:
+    resolution: {integrity: sha512-OKXuRj6kdIsjJGm0DCRMFUSY9IcpDZK0pLuPUwWqqG8bIZjfyFNMi3zfJCCfCyaHVqTHUFG2KRWAv5UlCwJ1iA==}
     engines: {node: '>=22.13'}
     hasBin: true
 
 snapshots:
 
-  '@pnpm/exe@11.10.0':
+  '@pnpm/exe@11.29.2':
     dependencies:
       '@reflink/reflink': 0.1.19
       detect-libc: 2.1.2
     optionalDependencies:
-      '@pnpm/linux-arm64': 11.10.0
-      '@pnpm/linux-x64': 11.10.0
-      '@pnpm/linuxstatic-arm64': 11.10.0
-      '@pnpm/linuxstatic-x64': 11.10.0
-      '@pnpm/macos-arm64': 11.10.0
-      '@pnpm/win-arm64': 11.10.0
-      '@pnpm/win-x64': 11.10.0
+      '@pnpm/linux-arm64': 11.29.2
+      '@pnpm/linux-x64': 11.29.2
+      '@pnpm/linuxstatic-x64': 11.29.2
+      '@pnpm/macos-arm64': 11.29.2
+      '@pnpm/win-arm64': 11.29.2
+      '@pnpm/win-x64': 11.29.2
 
-  '@pnpm/linux-arm64@11.10.0':
+  '@pnpm/linux-arm64@11.29.2':
     optional: true
 
-  '@pnpm/linux-x64@11.10.0':
+  '@pnpm/linux-x64@11.29.2':
     optional: true
 
-  '@pnpm/linuxstatic-arm64@11.10.0':
+  '@pnpm/linuxstatic-x64@11.29.2':
     optional: true
 
-  '@pnpm/linuxstatic-x64@11.10.0':
+  '@pnpm/macos-arm64@11.29.2':
     optional: true
 
-  '@pnpm/macos-arm64@11.10.0':
+  '@pnpm/win-arm64@11.29.2':
     optional: true
 
-  '@pnpm/win-arm64@11.10.0':
-    optional: true
-
-  '@pnpm/win-x64@11.10.0':
+  '@pnpm/win-x64@11.29.2':
     optional: true
 
   '@reflink/reflink-darwin-arm64@0.1.19':
@@ -194,7 +184,7 @@ snapshots:
 
   detect-libc@2.1.2: {}
 
-  pnpm@11.10.0: {}
+  pnpm@11.29.2: {}
 
 ---
 lockfileVersion: '9.0'
